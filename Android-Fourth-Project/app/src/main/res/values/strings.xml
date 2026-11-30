@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android 课程实验四</string>
+    <string name="main_lab_label">实验四 · ANDROID INTENT</string>
+    <string name="main_heading">Android Intent 实验</string>
+    <string name="main_prompt">请选择实验模块</string>
+    <string name="module_photo_picker">实验一：界面效果参考</string>
+    <string name="module_intent_toolbox">实验二：使用隐式 Intent 调用系统应用</string>
+
+    <string name="photo_lab_label">实验一 · PHOTO PICKER</string>
+    <string name="photo_heading">图片选择</string>
+    <string name="photo_description">选择一张图片并在应用内预览</string>
+    <string name="no_image">暂无图片</string>
+    <string name="choose_image">选择图片</string>
+    <string name="choose_again">重新选择</string>
+    <string name="selected_image_description">已选择的图片预览</string>
+    <string name="photo_picker_unavailable">当前设备没有可用的图片选择器</string>
+    <string name="image_open_failed">无法打开所选图片</string>
+
+    <string name="intent_lab_label">实验二 · IMPLICIT INTENT</string>
+    <string name="intent_heading">Intent 工具箱</string>
+    <string name="intent_description">通过隐式 Intent 调用设备上的系统应用</string>
+    <string name="action_web">打开网页</string>
+    <string name="action_dial">打开拨号界面</string>
+    <string name="action_sms">编辑短信</string>
+    <string name="action_map">打开地图</string>
+    <string name="action_email">编辑邮件</string>
+    <string name="action_share">分享文本</string>
+    <string name="action_settings">打开系统设置</string>
+    <string name="no_handler_message">当前设备没有可处理该操作的应用</string>
+    <string name="intent_footer">拨号、短信和邮件仅打开预填界面，不会直接执行。</string>
+
+    <string name="demo_web_uri" translatable="false">https://www.example.com</string>
+    <string name="demo_phone_uri" translatable="false">tel:10086</string>
+    <string name="demo_sms_uri" translatable="false">smsto:10086</string>
+    <string name="demo_sms_body">Android 隐式 Intent 实验</string>
+    <string name="demo_map_uri" translatable="false">geo:0,0?q=Fujian%20Normal%20University</string>
+    <string name="demo_email_uri" translatable="false">mailto:student@example.com</string>
+    <string name="demo_email_subject">Android Intent 实验</string>
+    <string name="demo_email_body">这是使用隐式 Intent 预填的邮件正文。</string>
+    <string name="demo_share_text">我正在完成 Android 隐式 Intent 实验。</string>
+    <string name="share_chooser_title">分享文本</string>
+</resources>
